@@ -1,0 +1,6 @@
+{
+  "name": "إدارة الحسابات والمبيعات",
+  "description": "تطبيق إدارة الحسابات والفواتير والمبيعات بتصميم Material 3 يعمل بدون إنترنت مع كود Kotlin و Jetpack Compose.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
